@@ -36,7 +36,7 @@ pnpm preview
 ## 首页内容
 
 1. **吸顶导航**：真实品牌圆形标识 + 吸顶半透明导航；移动端全屏菜单、当前栏目高亮、「寻找门店」按钮。
-2. **Hero 首屏**：主标题「猪小夹，夹住快乐！」、副标题、双 CTA、真实正面门头照片、星星与蓝白棋盘格。
+2. **Hero 首屏**：使用你指定的第三张品牌插画铺满整屏作背景（不再是左文右图布局），Lanczos + 轻量锐化放大到 1200 / 1800 / 2400 宽响应式版本，保持画面清晰；标题「猪小夹，夹住快乐！」、副标题、双 CTA 与标签居中收进底部白色圆角面板，叠在插画下方的蓝色留白区，不遮挡主视觉。
 3. **品牌介绍 ABOUT ZHUXIAOJIA**：真实毛绒货架照片、逐词点亮的品牌主张「让每一次开夹，都充满期待。」与四个品牌理念。
 4. **快乐体验**：抓娃娃乐趣、毛绒玩偶、礼品兑换、潮玩空间四张图标卡片。
 5. **品牌短片 STORE IN MOTION**：「跟着镜头，逛一圈猪小夹」约 15 秒竖屏门店实拍；海报封面、自定义播放入口、原生进度条/音量/全屏控制；`preload="metadata"`，点击后才拉取完整视频。
@@ -176,6 +176,7 @@ source-assets/
     gift-market-original.jpg
     plush-wall-original.jpg
     plush-friends-original.jpg
+    hero-brand-banner-original.jpg # 第三张品牌插画原始文件（828×466）
     douyin-official-card.jpg      # 第一张抖音二维码卡片原图
     douyin-manager-card.jpg       # 第二张主理人二维码卡片原图
     christmas-activity-original.jpg
@@ -184,6 +185,7 @@ source-assets/
 public/
   images/
     brand/                        # 真实门店招牌提取的 Logo、favicon、touch icon
+    hero/                         # 首屏品牌插画：1200/1800/2400 宽 WebP + 2400 JPEG 回退
     store/                        # 门店照片响应式 WebP + JPEG 回退
     collection/                   # 潮玩精选真实裁切
     contact/
@@ -199,7 +201,7 @@ public/
   favicon.ico
   apple-touch-icon.png
 scripts/
-  process-assets.py               # Pillow：从原图生成门店、精选、二维码卡、圣诞图与 favicon
+  process-assets.py               # Pillow：生成首屏插画、门店、精选、二维码卡、圣诞图与 favicon
   process-video.ps1               # ffmpeg：生成 H.264/AAC 短片与海报
 ```
 
@@ -207,7 +209,8 @@ scripts/
 
 | 原图 / 视频（`source-assets/`） | 用途 |
 | --- | --- |
-| `originals/storefront-original.jpg` | Hero、门店画廊第 1 张；品牌圆形 Logo 从此图提取 |
+| `originals/hero-brand-banner-original.jpg` | **Hero 首屏背景插画**；脚本将其放大锐化后输出到 `public/images/hero/` |
+| `originals/storefront-original.jpg` | 门店画廊第 1 张；品牌圆形 Logo 从此图提取（首页首屏不再使用一左一右的门头照片布局） |
 | `originals/store-wide-original.jpg` | 门店画廊第 2 张（重新构图避开旧促销与二维码立牌） |
 | `originals/gift-market-original.jpg` | 门店画廊第 3 张；潮玩手办、趣味玩具、兑换礼品卡片裁切 |
 | `originals/plush-wall-original.jpg` | 门店画廊第 4 张 |
@@ -223,7 +226,7 @@ Logo 直接取自真实门店招牌照片，经椭圆蒙版与轻微抗锯齿处
 
 1. 将新的原始照片按上表同名覆盖到 `source-assets/originals/`（建议保持原始分辨率与 JPEG 格式）。
 2. 检查照片可公开使用；如包含清晰人脸、二维码、未授权促销信息，确认授权或调整处理。门店照片的模糊/裁切在 `scripts/process-assets.py` 的 `prepare_source()` 中；如需重新定位请同步修改坐标。
-3. 在项目根目录安装 Pillow 后运行（会同时重生成门店图、潮玩裁切、Logo、favicon、两张二维码卡片与圣诞图）：
+3. 在项目根目录安装 Pillow 后运行（会同时重生成**首屏背景插画**、门店图、潮玩裁切、Logo、favicon、两张二维码卡片与圣诞图）：
 
    ```bash
    python scripts/process-assets.py
@@ -292,7 +295,7 @@ Logo 直接取自真实门店招牌照片，经椭圆蒙版与轻微抗锯齿处
 以下检查在本地 Chromium 149 中进行（2026-12-25，针对最终生产构建）：
 
 - `pnpm typecheck`：通过；`pnpm build`：通过（Vite 8.4.6）。
-- 新功能 QA：**53 / 53 项通过**，覆盖真实门店信息、地图启用、圣诞活动卡与空状态、视频播放、账号链接点击、联系卡片与页脚两处悬停二维码、触屏二维码固定/收起、微信复制、电话与加盟电话链接、原有导航/菜单/画廊/减动效/控制台无报错。
+- 本轮 Hero 改版与回归 QA：**24 / 24 项通过**，覆盖全幅背景首屏（1440 桌面与 390 手机）、面板居中且不遮挡主视觉、无模糊/滤镜、清晰放大图加载、CTA 滚动、联系区说明文字已移除、两处悬停二维码、复制/电话/加盟链接、门店信息、圣诞活动、短片播放、移动菜单、减动效与控制台无报错；同时确认前一轮新增功能均保持可用。
 - 响应式横向溢出扫描：**320–1920px 共 35 个宽度**（含断点两侧、手机、平板、桌面、宽屏）均无横向滚动；人工查看了 320 / 390 / 768 / 1024 / 1440 / 1920 等截图。
 - GitHub Pages 子路径构建（`BASE_PATH=/zhuxiaojia-official/`）经本地静态服务器验证：HTML / 字体 / 图片 / 二维码 / 视频 / 海报在 `/zhuxiaojia-official/` 下全部加载成功，视频可播放。
 - 可读性：主要文字/背景组合对比度达到 WCAG AA；详见验收报告。

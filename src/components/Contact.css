@@ -117,15 +117,6 @@
   line-height: 1.6;
 }
 
-.contact-banner__desc {
-  max-width: 500px;
-  margin-top: 12px;
-  color: rgba(234, 245, 255, 0.82);
-  font-size: 0.96875rem;
-  line-height: 1.85;
-  text-wrap: pretty;
-}
-
 /* Franchise & principal contact ------------------------------------------- */
 .contact-franchise {
   display: flex;
@@ -361,7 +352,6 @@
     padding: 44px 36px;
   }
 
-  .contact-banner__desc,
   .contact-franchise {
     max-width: 600px;
   }
@@ -394,12 +384,6 @@
   .contact-banner__subtitle {
     margin-top: 13px;
     font-size: 1.0625rem;
-  }
-
-  .contact-banner__desc {
-    margin-top: 9px;
-    font-size: 0.9375rem;
-    line-height: 1.8;
   }
 
   .contact-banner__checker {

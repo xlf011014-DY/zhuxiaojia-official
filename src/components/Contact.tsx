@@ -48,7 +48,6 @@ export function Contact() {
               <span className="contact-banner__accent">{accent}</span>
             </h2>
             <p className="contact-banner__subtitle">{CONTACT.subtitle}</p>
-            <p className="contact-banner__desc">{CONTACT.description}</p>
 
             {phone ? (
               <div className="contact-franchise">

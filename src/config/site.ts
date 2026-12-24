@@ -135,15 +135,12 @@ export interface SiteConfig {
   };
   nav: NavItem[];
   hero: {
-    location: string;
     titleLines: [string, string];
     subtitle: string;
     primaryCta: string;
     secondaryCta: string;
     highlights: string[];
     image: ImageAsset;
-    imageBadge: string;
-    helloSticker: string;
   };
   about: {
     eyebrow: string;
@@ -191,7 +188,6 @@ export interface SiteConfig {
     eyebrow: string;
     title: string;
     subtitle: string;
-    description: string;
     douyinTitle: string;
     douyinNote: string;
     pendingLabel: string;
@@ -219,6 +215,14 @@ const storefrontImage: ImageAsset = {
   height: 2364,
   fallback: assetUrl('/images/store/storefront-1600.jpg'),
   webpSrcSet: webpSrcSet('/images/store/storefront', [640, 900, 1200, 1600]),
+};
+
+const heroBannerImage: ImageAsset = {
+  alt: '猪小夹蓝色品牌插画：戴圆框眼镜的小猪趴在粉色浮板上，周围有云朵、星星与游戏机，画面写有 ZHU XIAOJIA、弹指之间 乐享无限、WELCOME TO PLAY',
+  width: 828,
+  height: 466,
+  fallback: assetUrl('/images/hero/hero-brand-banner-2400.jpg'),
+  webpSrcSet: webpSrcSet('/images/hero/hero-brand-banner', [1200, 1800, 2400]),
 };
 
 const storeWideImage: ImageAsset = {
@@ -332,15 +336,12 @@ export const siteConfig: SiteConfig = {
     { label: '联系我们', href: '#contact' },
   ],
   hero: {
-    location: '福建 · 泉州',
     titleLines: ['猪小夹，', '夹住快乐！'],
     subtitle: '泉州潮玩抓娃娃乐园，和朋友一起开启惊喜时光。',
     primaryCta: '探索猪小夹',
     secondaryCta: '寻找门店',
     highlights: ['毛绒玩偶', '潮玩手办', '礼品兑换'],
-    image: storefrontImage,
-    imageBadge: '猪小夹 · 门店实拍',
-    helloSticker: 'HELLO, 泉州!',
+    image: heroBannerImage,
   },
   about: {
     eyebrow: 'ABOUT ZHUXIAOJIA',
@@ -558,7 +559,6 @@ export const siteConfig: SiteConfig = {
     eyebrow: 'SAY HELLO',
     title: '想来猪小夹玩？',
     subtitle: '和我们一起发现更多快乐。',
-    description: '先来抖音找我们。悬停账号名称即可查看二维码，点击蓝字直接前往抖音；手机请点「二维码」。',
     douyinTitle: '在抖音找到我们',
     douyinNote: '悬停或点击「二维码」查看名片，点击蓝字前往抖音。',
     pendingLabel: '待补充',

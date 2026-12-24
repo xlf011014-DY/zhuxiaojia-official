@@ -1,267 +1,122 @@
 [
   {
-    "name": "SEO title, description, canonical & absolute OG image",
-    "pass": true,
-    "extra": "https://xlf011014-dy.github.io/zhuxiaojia-official/"
-  },
-  {
-    "name": "JSON-LD contains real address, hours, phone and official link",
-    "pass": true,
-    "extra": "Organization,LocalBusiness / Mo-Su 10:00-22:00"
-  },
-  {
-    "name": "HTML language is zh-CN",
-    "pass": true,
-    "extra": ""
-  },
-  {
-    "name": "No duplicate IDs & exactly one H1 slogan",
+    "name": "Title, H1, description, canonical and eight sections intact",
     "pass": true,
     "extra": "猪小夹，夹住快乐！"
   },
   {
-    "name": "Eight sections including brand film in order",
-    "pass": true,
-    "extra": "home,about,experiences,film,collection,stores,news,contact"
-  },
-  {
-    "name": "Every image has alt; all non-hero content images are lazy",
+    "name": "No duplicate IDs, every img has alt, no dead links",
     "pass": true,
     "extra": ""
   },
   {
-    "name": "No dead \"#\" anchors, empty names or untyped buttons",
+    "name": "Hero is a full-bleed background illustration, not a left/right split",
+    "pass": true,
+    "extra": "{\"stage\":{\"w\":1440,\"h\":810},\"bg\":{\"w\":1440,\"h\":810,\"fit\":\"cover\",\"filter\":\"none\",\"opacity\":\"1\",\"cls\":\"hero__bg\",\"loading\":\"eager\",\"priority\":\"high\"},\"display\":\"block\"}"
+  },
+  {
+    "name": "Supplied third illustration is used crisp and unblurred",
+    "pass": true,
+    "extra": "{\"src\":\"hero-brand-banner-1800.webp\",\"natural\":[1440,810],\"filter\":\"none\"}"
+  },
+  {
+    "name": "Copy panel is centered over the empty blue band and visible in first viewport",
+    "pass": true,
+    "extra": "{\"w\":980,\"l\":230,\"r\":1210,\"t\":650,\"b\":970,\"bg\":\"rgba(255, 255, 255, 0.965)\",\"textAlign\":\"center\"}"
+  },
+  {
+    "name": "Screenshot paragraph is removed from the contact banner",
+    "pass": true,
+    "extra": "SAY HELLO 想来猪小夹玩？ 和我们一起发现更多快乐。 加盟沟通 想聊聊加盟合作？请联系主要负责人。 主要负责人电话 17359661633"
+  },
+  {
+    "name": "Contact banner retains title, subtitle and franchise block",
     "pass": true,
     "extra": ""
   },
   {
-    "name": "All visible and page images decoded after scrolling",
+    "name": "Account labels and real destinations remain intact",
     "pass": true,
-    "extra": "[]"
+    "extra": "[{\"text\":\"抖音官方号\",\"href\":\"https://v.douyin.com/JPjBc-35FsQ/\"},{\"text\":\"猪小夹主理人\",\"href\":\"https://www.douyin.com/search/73659109621?type=user\"}]"
   },
   {
-    "name": "All scroll reveals fired & six statement words lit",
-    "pass": true,
-    "extra": ""
-  },
-  {
-    "name": "Sticky header gets scrolled state",
+    "name": "WeChat, phone and franchise links intact",
     "pass": true,
     "extra": ""
   },
   {
-    "name": "All six nav links scroll correctly and update active state",
+    "name": "Hovering 抖音官方号 still reveals official QR card",
     "pass": true,
-    "extra": "[{\"label\":\"品牌介绍\",\"top\":98,\"active\":\"品牌介绍\",\"ok\":true},{\"label\":\"潮玩精选\",\"top\":98,\"active\":\"潮玩精选\",\"ok\":true},{\"label\":\"门店展示\",\"top\":98,\"active\":\"门店展示\",\"ok\":true},{\"label\":\"活动资讯\",\"top\":98,\"active\":\"活动资讯\",\"ok\":true},{\"label\":\"联系我们\",\"top\":98,\"active\":\"联系我们\",\"ok\":true},{\"label\":\"首页\",\"top\":0,\"active\":\"首页\",\"ok\":true}]"
+    "extra": "{\"text\":\"抖音官方号 扫码查看 @猪小夹官方号 抖音号 91365475363\",\"img\":\"douyin-official-card.webp\",\"ok\":true}"
   },
   {
-    "name": "Brand film belongs to 品牌介绍 in the navigation state",
-    "pass": true,
-    "extra": "品牌介绍"
-  },
-  {
-    "name": "Hero primary CTA scrolls to About",
-    "pass": true,
-    "extra": "about top=98"
-  },
-  {
-    "name": "Hero secondary CTA scrolls to Store section",
-    "pass": true,
-    "extra": "stores top=98"
-  },
-  {
-    "name": "Header \"寻找门店\" CTA scrolls to Store section",
-    "pass": true,
-    "extra": "stores top=98"
-  },
-  {
-    "name": "Store shows real city, address, hours and phone with no pending facts",
-    "pass": true,
-    "extra": "{\"所在城市\":\"福建 · 泉州\",\"详细地址\":\"福建省泉州市晋江市池店镇龙池路1号C区C5\",\"营业时间\":\"10:00–22:00\",\"联系电话\":\"17359661633\"}"
-  },
-  {
-    "name": "Map navigation enabled now that a real address exists",
-    "pass": true,
-    "extra": "https://uri.amap.com/search?keyword=%E7%8C%AA%E5%B0%8F%E5%A4%B9%20%E7%A6%8F%E5%BB%BA%E7%9C%81%E6%B3%89%E5%B7%9E%E5%B8%82%E6%99%8B%E6%B1%9F%E5%B8%82%E6%B1%A0%E5%BA%97%E9%95%87%E9%BE%99%E6%B1%A0%E8%B7%AF1%E5%8F%B7C%E5%8C%BAC5&city=%E7%A6%8F%E5%BB%BA%E6%B3%89%E5%B7%9E | 将在新窗口打开地图"
-  },
-  {
-    "name": "Store phone action is a tel: link",
-    "pass": true,
-    "extra": "tel:17359661633"
-  },
-  {
-    "name": "Christmas activity is published as the featured real news story",
-    "pass": true,
-    "extra": "{\"title\":\"圣诞活动｜ 把节日快乐夹个满怀\",\"category\":\"节日企划\",\"date\":\"12月20日—24日\",\"img\":\"christmas-activity-900.webp\"}"
-  },
-  {
-    "name": "Christmas story copy is grounded in provided photo and links to no invented activity URL",
-    "pass": true,
-    "extra": ""
-  },
-  {
-    "name": "Other news categories keep friendly empty states; 节日企划 shows the activity",
-    "pass": true,
-    "extra": "{\"门店活动\":{\"pressed\":\"门店活动\",\"cardCount\":0,\"emptyTitle\":\"门店里的下一次相聚，还在准备\"},\"新品上架\":{\"pressed\":\"新品上架\",\"cardCount\":0,\"emptyTitle\":\"新朋友还在路上\"},\"节日企划\":{\"pressed\":\"节日企划\",\"cardCount\":1,\"emptyTitle\":null}}"
-  },
-  {
-    "name": "Empty-state copy button still copies the official Douyin ID",
-    "pass": true,
-    "extra": "91365475363"
-  },
-  {
-    "name": "Brand film renders a lazy-loading 9:16 video with poster, native controls and custom play button",
-    "pass": true,
-    "extra": "{\"exists\":true,\"paused\":true,\"duration\":14.813673,\"videoWidth\":720,\"videoHeight\":1280,\"poster\":\"zhuxiaojia-store-tour-poster.jpg\",\"src\":\"zhuxiaojia-store-tour.mp4\",\"overlay\":true,\"preload\":\"metadata\",\"controls\":true,\"playsInline\":true}"
-  },
-  {
-    "name": "Clicking the film button starts playback and hides the custom overlay",
-    "pass": true,
-    "extra": "{\"paused\":false,\"time\":1.16,\"overlay\":false,\"readyState\":4}"
-  },
-  {
-    "name": "Film \"去门店展示逛逛\" link scrolls to store gallery",
-    "pass": true,
-    "extra": "stores top=98"
-  },
-  {
-    "name": "Contact card shows exact labels and clickable account links",
-    "pass": true,
-    "extra": "[{\"text\":\"抖音官方号\",\"href\":\"https://v.douyin.com/JPjBc-35FsQ/\",\"target\":\"_blank\",\"rel\":\"noopener noreferrer\"},{\"text\":\"猪小夹主理人\",\"href\":\"https://www.douyin.com/search/73659109621?type=user\",\"target\":\"_blank\",\"rel\":\"noopener noreferrer\"}]"
-  },
-  {
-    "name": "WeChat ID and phone are real, clickable or copyable values",
-    "pass": true,
-    "extra": "[\"微信zh-I-yp\",\"联系电话17359661633拨打\"]"
-  },
-  {
-    "name": "Franchise block shows principal phone and call link",
-    "pass": true,
-    "extra": "加盟沟通 想聊聊加盟合作？请联系主要负责人。 主要负责人电话 17359661633"
-  },
-  {
-    "name": "Hovering 抖音官方号 reveals the first QR screenshot in a fixed popover inside the viewport",
-    "pass": true,
-    "extra": "{\"count\":1,\"text\":\"抖音官方号 扫码查看 @猪小夹官方号 抖音号 91365475363\",\"img\":\"douyin-official-card.webp\",\"alt\":\"抖音官方号二维码卡片：戴圆框眼镜的粉色小猪标识，账号 @猪小夹官方号，抖音号 91365475363\",\"rect\":{\"l\":705,\"t\":24,\"r\":953,\"b\":353},\"imgOk\":true,\"vw\":1440,\"vh\":1000}"
-  },
-  {
-    "name": "Hovering 猪小夹主理人 reveals the second QR screenshot",
-    "pass": true,
-    "extra": "{\"text\":\"猪小夹主理人 扫码查看 @猪小夹主理人 抖音号 73659109621\",\"img\":\"douyin-manager-card.webp\",\"alt\":\"猪小夹主理人抖音二维码卡片，中央为主理人照片，账号 @猪小夹主理人，抖音号 73659109621\",\"imgOk\":true}"
-  },
-  {
-    "name": "Hover QR closes after the pointer leaves",
-    "pass": true,
-    "extra": ""
-  },
-  {
-    "name": "QR button pins the official QR card and exposes aria-expanded",
-    "pass": true,
-    "extra": "{\"popovers\":1,\"expanded\":\"true\"}"
-  },
-  {
-    "name": "Escape dismisses a pinned QR card",
-    "pass": true,
-    "extra": "{\"popovers\":0,\"expanded\":\"false\"}"
-  },
-  {
-    "name": "Clicking outside dismisses a pinned QR card",
-    "pass": true,
-    "extra": ""
-  },
-  {
-    "name": "Keyboard focus on the manager link reveals its QR card",
+    "name": "Hovering 猪小夹主理人 still reveals manager QR card",
     "pass": true,
     "extra": "douyin-manager-card.webp"
   },
   {
-    "name": "Tabbing inside the account entry keeps the QR visible until focus leaves",
+    "name": "Copy buttons for official, manager and WeChat still work",
     "pass": true,
-    "extra": "popovers=1"
+    "extra": "{\"clip1\":\"91365475363\",\"clip2\":\"73659109621\",\"clip3\":\"zh-I-yp\"}"
   },
   {
-    "name": "Copy buttons work for official, manager and WeChat",
-    "pass": true,
-    "extra": "{\"official\":\"91365475363\",\"manager\":\"73659109621\",\"wechat\":\"zh-I-yp\"}"
-  },
-  {
-    "name": "Clicking the account labels opens the real external destinations",
-    "pass": true,
-    "extra": "{\"officialPopupUrl\":\"https://v.douyin.com/JPjBc-35FsQ/\",\"managerPopupUrl\":\"https://www.douyin.com/search/73659109621?type=user\"}"
-  },
-  {
-    "name": "Footer repeats clickable official/manager links, WeChat and phone",
-    "pass": true,
-    "extra": "找到我们 抖音官方号 @猪小夹官方号 91365475363 猪小夹主理人 @猪小夹主理人 73659109621 微信 zh-I-yp 联系电话 17359661633 福建 · 泉州 · 泉州潮玩抓娃娃乐园"
-  },
-  {
-    "name": "Hovering footer 抖音官方号 reveals the official QR without clipping",
-    "pass": true,
-    "extra": "{\"img\":\"douyin-official-card.webp\",\"text\":\"抖音官方号 扫码查看 @猪小夹官方号 抖音号 91365475363\",\"rect\":{\"t\":272,\"b\":601,\"l\":1002,\"r\":1250},\"vw\":1440,\"vh\":1000}"
-  },
-  {
-    "name": "Hovering footer 猪小夹主理人 reveals the manager QR",
-    "pass": true,
-    "extra": "douyin-manager-card.webp"
-  },
-  {
-    "name": "Footer back-to-top link returns to the top",
+    "name": "Footer account labels remain clickable with hover QR",
     "pass": true,
     "extra": ""
   },
   {
-    "name": "Gallery lightbox still opens as a focused modal with scroll lock",
+    "name": "Store shows full real address, hours, phone and enabled map",
     "pass": true,
-    "extra": "{\"open\":true,\"title\":\"正面门头\",\"focus\":\"关闭图片预览\",\"locked\":true}"
+    "extra": "[\"福建 · 泉州\",\"福建省泉州市晋江市池店镇龙池路1号C区C5\",\"10:00–22:00\",\"17359661633\"]"
   },
   {
-    "name": "Lightbox arrow/End/Escape still work and restore focus",
+    "name": "Christmas activity feature card remains intact",
     "pass": true,
-    "extra": "{\"lbTitle\":\"毛绒玩偶墙\",\"lbClosed\":{\"open\":false,\"focus\":\"store-gallery__item store-gallery__item--storefront\"}}"
+    "extra": "{\"title\":\"圣诞活动｜ 把节日快乐夹个满怀\",\"date\":\"12月20日—24日\",\"img\":\"christmas-activity-900.webp\",\"ok\":true,\"category\":\"节日企划\"}"
   },
   {
-    "name": "Mobile full-screen menu still opens, locks scroll and fits six links",
+    "name": "Brand film still loads poster, plays after click and hides overlay",
     "pass": true,
-    "extra": "{\"open\":true,\"expanded\":\"true\",\"locked\":true,\"linksVisible\":6,\"focusInside\":true}"
+    "extra": "{\"filmBefore\":{\"paused\":true,\"duration\":14.813673,\"overlay\":true,\"poster\":\"zhuxiaojia-store-tour-poster.jpg\"},\"filmAfter\":{\"paused\":false,\"time\":0.79,\"overlay\":false}}"
   },
   {
-    "name": "Mobile nav link closes menu and lands on contact section",
+    "name": "New hero CTA buttons still scroll to About and Store sections",
     "pass": true,
-    "extra": "{\"open\":false,\"contactTop\":84,\"overflow\":\"\"}"
+    "extra": "{\"aboutTop\":98,\"storesTop\":98}"
   },
   {
-    "name": "Mobile QR button pins the official QR inside the viewport",
-    "pass": true,
-    "extra": "{\"exists\":true,\"img\":\"douyin-official-card.webp\",\"expanded\":\"true\",\"rect\":{\"l\":16,\"t\":49,\"r\":264,\"b\":378},\"vw\":390,\"vh\":844}"
-  },
-  {
-    "name": "Mobile tapping outside dismisses the pinned QR",
+    "name": "All page images decode after scrolling",
     "pass": true,
     "extra": ""
   },
   {
-    "name": "Mobile film frame keeps the 9:16 media area fully inside the screen",
+    "name": "No console errors/warnings or unexpected failed requests",
     "pass": true,
-    "extra": "{\"frame\":{\"w\":316,\"h\":562},\"overlay\":{\"w\":304,\"h\":550}}"
+    "extra": "{\"consoleIssues\":[],\"failed\":[]}"
   },
   {
-    "name": "Film plays on mobile after tapping the play button",
+    "name": "Mobile hero shows clear background, centered panel and fits first viewport",
     "pass": true,
-    "extra": "{\"paused\":false,\"time\":0.96,\"overlay\":false}"
+    "extra": "{\"sw\":390,\"iw\":390,\"stageW\":390,\"panelL\":16,\"panelR\":374,\"panelB\":587,\"vh\":844,\"bg\":\"hero-brand-banner-1200.webp\",\"bgOk\":true,\"title\":\"猪小夹，夹住快乐！\"}"
   },
   {
-    "name": "Mobile page produced no console errors",
+    "name": "Mobile menu still opens and closes with Escape",
     "pass": true,
     "extra": ""
   },
   {
-    "name": "Reduced-motion mode shows all content immediately",
+    "name": "Mobile contact also omits the removed paragraph",
     "pass": true,
-    "extra": "{\"revealsAllVisible\":true,\"wordsLit\":true,\"heroOpacity\":\"1\",\"scrollBehavior\":\"auto\"}"
+    "extra": "removed"
   },
   {
-    "name": "No console errors/warnings or failed requests during the production run",
+    "name": "Mobile page has no console errors",
     "pass": true,
-    "extra": "{\"consoleIssues\":[],\"failedRequests\":[]}"
+    "extra": ""
+  },
+  {
+    "name": "Reduced-motion mode shows new hero & content immediately",
+    "pass": true,
+    "extra": "{\"visible\":true,\"heroOpacity\":\"1\",\"words\":true,\"scroll\":\"auto\"}"
   }
 ]
