@@ -1,0 +1,453 @@
+.contact {
+  position: relative;
+  padding: 12px 0 108px;
+  background: #fff;
+}
+
+.contact-banner {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
+  align-items: center;
+  gap: 44px;
+  padding: 56px 60px;
+  overflow: hidden;
+  border-radius: 44px;
+  background:
+    radial-gradient(circle at 92% 8%, rgba(103, 191, 255, 0.3), transparent 34%),
+    var(--blue-deep);
+  box-shadow: 0 34px 70px -38px rgba(16, 58, 155, 0.65);
+  color: #fff;
+}
+
+.contact-banner__checker {
+  position: absolute;
+  z-index: 0;
+  right: -24px;
+  bottom: -22px;
+  width: 212px;
+  height: 150px;
+  border-radius: 32px;
+  background-size: 32px 32px;
+  opacity: 0.2;
+  transform: rotate(-8deg);
+  pointer-events: none;
+}
+
+.contact-banner__star {
+  position: absolute;
+  z-index: 0;
+  pointer-events: none;
+  filter: drop-shadow(0 4px 0 rgba(5, 20, 58, 0.22));
+}
+
+.contact-banner__star--pink {
+  top: 34px;
+  right: 45%;
+  color: var(--pink);
+  transform: rotate(11deg);
+}
+
+.contact-banner__star--yellow {
+  bottom: 38px;
+  left: 40%;
+  color: var(--yellow);
+  transform: rotate(-12deg);
+}
+
+.contact-banner__dot {
+  position: absolute;
+  top: 24%;
+  left: 45%;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--sky);
+  opacity: 0.9;
+}
+
+.contact-banner__copy {
+  position: relative;
+  z-index: 1;
+  min-width: 0;
+}
+
+.contact-banner__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--yellow);
+  font-family: var(--font-latin);
+  font-size: 0.75rem;
+  font-weight: 800;
+  line-height: 1.5;
+  letter-spacing: 0.17em;
+}
+
+.contact-banner__eyebrow svg {
+  flex: none;
+  color: var(--ink);
+  transform: rotate(-8deg);
+}
+
+.contact-banner__title {
+  margin-top: 16px;
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 5.1vw, 4.8rem);
+  font-weight: 400;
+  line-height: 1.14;
+  letter-spacing: 0.01em;
+  text-wrap: balance;
+}
+
+.contact-banner__accent {
+  display: inline-block;
+  margin-left: 0.06em;
+  color: var(--yellow);
+  transform: rotate(-2deg);
+}
+
+.contact-banner__subtitle {
+  margin-top: 16px;
+  color: #fff;
+  font-size: 1.1875rem;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+.contact-banner__desc {
+  max-width: 500px;
+  margin-top: 12px;
+  color: rgba(234, 245, 255, 0.82);
+  font-size: 0.96875rem;
+  line-height: 1.85;
+  text-wrap: pretty;
+}
+
+/* Franchise & principal contact ------------------------------------------- */
+.contact-franchise {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 18px;
+  max-width: 520px;
+  margin-top: 24px;
+  padding-top: 22px;
+  border-top: 1px solid rgba(255, 255, 255, 0.17);
+}
+
+.contact-franchise__copy {
+  flex: 1 1 180px;
+  min-width: 0;
+}
+
+.contact-franchise__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--yellow);
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 0.06em;
+}
+
+.contact-franchise__copy p {
+  margin-top: 5px;
+  color: rgba(234, 245, 255, 0.86);
+  font-size: 0.9375rem;
+  line-height: 1.7;
+}
+
+.contact-franchise__phone {
+  display: inline-flex;
+  flex: none;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  min-height: 58px;
+  padding: 8px 17px;
+  border-radius: 16px;
+  background: var(--yellow);
+  box-shadow: 0 12px 24px -16px rgba(0, 0, 0, 0.45);
+  color: var(--ink);
+  text-decoration: none;
+  transition:
+    background-color 0.3s var(--ease),
+    transform 0.35s var(--ease);
+}
+
+.contact-franchise__phone:hover {
+  background: #ffe087;
+  transform: translateY(-2px);
+}
+
+.contact-franchise__phone:active {
+  transform: scale(0.98);
+}
+
+.contact-franchise__phone:focus-visible {
+  outline-color: #fff;
+}
+
+.contact-franchise__phone-label {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  line-height: 1.4;
+  opacity: 0.82;
+}
+
+.contact-franchise__number {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-family: var(--font-latin);
+  font-size: 1.0625rem;
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: 0.015em;
+  white-space: nowrap;
+}
+
+.contact-franchise__number svg {
+  flex: none;
+  color: var(--blue-deep);
+}
+
+/* Contact card ------------------------------------------------------------ */
+.contact-card {
+  position: relative;
+  z-index: 1;
+  min-width: 0;
+  padding: 24px 24px 22px;
+  border-radius: 28px;
+  background: #fff;
+  box-shadow: 0 26px 50px -28px rgba(4, 20, 58, 0.45);
+  color: var(--ink);
+}
+
+.contact-card__head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 12px;
+}
+
+.contact-card__head-icon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 46px;
+  height: 46px;
+  border-radius: 16px;
+  background: var(--blue);
+  color: #fff;
+}
+
+.contact-card__head h3 {
+  color: var(--ink);
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.contact-card__head p {
+  margin-top: 2px;
+  color: var(--ink-soft);
+  font-size: 0.75rem;
+  line-height: 1.55;
+}
+
+.contact-card__list {
+  display: grid;
+  gap: 2px;
+  margin: 0 -8px;
+}
+
+.contact-card__list > li + li {
+  margin-top: 2px;
+  padding-top: 2px;
+  border-top: 1px solid var(--line-soft);
+}
+
+.contact-direct {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px 12px;
+  border: 1px solid var(--line-soft);
+  border-radius: 16px;
+  background: #f8fbff;
+  color: var(--ink);
+  text-align: left;
+  text-decoration: none;
+  transition:
+    border-color 0.3s var(--ease),
+    background-color 0.3s var(--ease);
+}
+
+.contact-direct:hover {
+  border-color: var(--sky);
+  background: var(--ice);
+}
+
+.contact-direct__icon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 11px;
+  background: var(--ice);
+  color: var(--blue);
+}
+
+.contact-direct__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  line-height: 1.4;
+}
+
+.contact-direct__body small {
+  color: var(--ink-soft);
+  font-size: 0.6875rem;
+  font-weight: 500;
+}
+
+.contact-direct__body strong {
+  margin-top: 2px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.015em;
+  overflow-wrap: anywhere;
+}
+
+.contact-direct > svg {
+  flex: none;
+  color: var(--blue);
+}
+
+.contact-direct__action {
+  flex: none;
+  color: var(--blue);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+@media (max-width: 1023px) {
+  .contact {
+    padding: 10px 0 90px;
+  }
+
+  .contact-banner {
+    gap: 32px;
+    padding: 46px 40px;
+    border-radius: 36px;
+  }
+}
+
+@media (max-width: 900px) {
+  .contact-banner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 30px;
+    width: min(100%, 780px);
+    margin-inline: auto;
+    padding: 44px 36px;
+  }
+
+  .contact-banner__desc,
+  .contact-franchise {
+    max-width: 600px;
+  }
+
+  .contact-card {
+    width: min(100%, 560px);
+  }
+}
+
+@media (max-width: 640px) {
+  .contact {
+    padding: 4px 0 72px;
+  }
+
+  .contact-banner {
+    gap: 26px;
+    padding: 32px 20px 22px;
+    border-radius: 30px;
+  }
+
+  .contact-banner__eyebrow {
+    font-size: 0.6875rem;
+  }
+
+  .contact-banner__title {
+    margin-top: 13px;
+    font-size: clamp(2.25rem, 11vw, 3.5rem);
+  }
+
+  .contact-banner__subtitle {
+    margin-top: 13px;
+    font-size: 1.0625rem;
+  }
+
+  .contact-banner__desc {
+    margin-top: 9px;
+    font-size: 0.9375rem;
+    line-height: 1.8;
+  }
+
+  .contact-banner__checker {
+    right: -20px;
+    bottom: -18px;
+    width: 150px;
+    height: 120px;
+    background-size: 26px 26px;
+  }
+
+  .contact-banner__star--pink {
+    top: 24px;
+    right: 22px;
+    width: 26px;
+    height: 26px;
+  }
+
+  .contact-banner__star--yellow,
+  .contact-banner__dot {
+    display: none;
+  }
+
+  .contact-franchise {
+    gap: 12px 14px;
+    margin-top: 20px;
+    padding-top: 18px;
+  }
+
+  .contact-franchise__phone {
+    align-items: center;
+    flex-direction: row;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    min-height: 48px;
+    padding: 0 14px;
+  }
+
+  .contact-franchise__phone-label {
+    font-size: 0.75rem;
+  }
+
+  .contact-franchise__number {
+    font-size: 1rem;
+  }
+
+  .contact-card {
+    padding: 20px 18px 18px;
+    border-radius: 24px;
+  }
+}

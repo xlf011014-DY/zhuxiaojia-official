@@ -1,0 +1,265 @@
+/* Contact-card variant ---------------------------------------------------- */
+.douyin-entry--card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 12px;
+  padding: 11px 8px;
+  border-radius: 16px;
+  transition: background-color 0.3s var(--ease);
+}
+
+.douyin-entry--card:hover {
+  background: #f5f9ff;
+}
+
+.douyin-entry__identity {
+  display: flex;
+  flex: 1 1 170px;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.douyin-entry__trigger {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 4px;
+  border-radius: 8px;
+  color: var(--blue-deep);
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.4;
+  text-decoration: none;
+  transition: color 0.3s var(--ease);
+}
+
+.douyin-entry__trigger:hover {
+  color: var(--blue);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.douyin-entry__trigger svg {
+  flex: none;
+  transition: transform 0.35s var(--ease);
+}
+
+.douyin-entry__trigger:hover svg {
+  transform: translate(2px, -2px);
+}
+
+.douyin-entry__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1px 9px;
+  color: var(--ink-soft);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+
+.douyin-entry__handle {
+  font-weight: 500;
+}
+
+.douyin-entry__id {
+  font-family: var(--font-latin);
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 0.025em;
+}
+
+.douyin-entry__actions {
+  display: flex;
+  align-items: center;
+  flex: none;
+  gap: 6px;
+}
+
+.douyin-entry__action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  flex: none;
+  min-height: 38px;
+  padding: 0 11px;
+  border-radius: 999px;
+  background: var(--ice);
+  color: var(--blue-deep);
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  transition:
+    background-color 0.3s var(--ease),
+    color 0.3s var(--ease),
+    transform 0.3s var(--ease);
+}
+
+.douyin-entry__action:hover,
+.douyin-entry__action[aria-expanded='true'],
+.douyin-entry__action--copy.is-copied {
+  background: var(--blue);
+  color: #fff;
+}
+
+.douyin-entry__action:active {
+  transform: scale(0.96);
+}
+
+/* Footer variant ---------------------------------------------------------- */
+.douyin-entry--footer {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+}
+
+.footer__account-link {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  border-radius: 10px;
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.3s var(--ease);
+}
+
+.footer__account-link:hover .footer__contact-role {
+  color: #fff;
+}
+
+.footer__account-link:hover .footer__contact-line > span {
+  text-decoration: underline;
+  text-decoration-color: var(--sky);
+  text-underline-offset: 4px;
+}
+
+.douyin-entry__qr-icon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  transition:
+    background-color 0.3s var(--ease),
+    border-color 0.3s var(--ease),
+    color 0.3s var(--ease),
+    transform 0.3s var(--ease);
+}
+
+.douyin-entry__qr-icon:hover,
+.douyin-entry__qr-icon[aria-expanded='true'] {
+  border-color: var(--sky);
+  background: var(--sky);
+  color: var(--navy);
+}
+
+.douyin-entry__qr-icon:active {
+  transform: scale(0.95);
+}
+
+/* Portal QR card ---------------------------------------------------------- */
+.qr-popover {
+  position: fixed;
+  z-index: 500;
+  padding: 10px 10px 12px;
+  border-radius: 22px;
+  background: #fff;
+  box-shadow:
+    0 26px 60px -22px rgba(6, 24, 66, 0.58),
+    0 0 0 1px rgba(16, 58, 155, 0.08);
+  color: var(--ink);
+  pointer-events: none;
+  animation: qr-popover-in 0.25s var(--ease) both;
+}
+
+.qr-popover__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 2px 4px 8px;
+  color: var(--blue-deep);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.qr-popover__hint {
+  color: var(--ink-soft);
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.qr-popover__img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 750 / 764;
+  border: 1px solid var(--line-soft);
+  border-radius: 15px;
+  object-fit: cover;
+}
+
+.qr-popover__meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1px;
+  padding: 9px 4px 0;
+}
+
+.qr-popover__meta strong {
+  color: var(--ink);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.qr-popover__meta span {
+  color: var(--ink-soft);
+  font-family: var(--font-latin);
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 0.025em;
+}
+
+@keyframes qr-popover-in {
+  from {
+    opacity: 0;
+    transform: translateY(5px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (max-width: 640px) {
+  .douyin-entry--card {
+    padding: 10px 6px;
+  }
+
+  .douyin-entry__trigger {
+    font-size: 1rem;
+  }
+
+  .douyin-entry__action {
+    min-height: 40px;
+  }
+}

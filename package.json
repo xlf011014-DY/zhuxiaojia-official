@@ -1,0 +1,30 @@
+{
+  "name": "zhuxiaojia-official",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "猪小夹 ZHUXIAOJIA 官方品牌宣传网站 · 福建泉州",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "assets": "python scripts/process-assets.py"
+  },
+  "dependencies": {
+    "@phosphor-icons/react": "2.1.10",
+    "@zxing/library": "^0.23.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "typescript": "7.1.2",
+    "vite": "8.4.6"
+  }
+}

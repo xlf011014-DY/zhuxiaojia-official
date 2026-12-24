@@ -1,0 +1,10 @@
+node_modules
+dist
+.DS_Store
+*.local
+*.log
+_work
+qa-artifacts
+_investigate_qr
+_inspect_video
+dist-gh
