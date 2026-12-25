@@ -121,7 +121,8 @@
 - [圣诞活动资讯](preview-news.png)
 - [联系我们（无说明段落）](preview-contact.png)
 - [抖音官方号悬停二维码](preview-contact-qr.png)
-- [页脚](preview-footer.png)
+- [页脚（含「翎」水印，桌面）](preview-footer.png)
+- [页脚（含「翎」水印，手机）](preview-mobile-footer.png)
 - [移动端联系我们](preview-mobile-contact.png)
 - [移动端圣诞活动资讯](preview-mobile-news.png)
 
@@ -145,4 +146,14 @@
   - 首屏背景为 `/zhuxiaojia-official/images/hero/hero-brand-banner-1800.webp` 且解码成功；7 个图层全部加载成功；文案顶 658、图层最低点 633，净空 25px；
   - 躺平猪 IP 图鉴：6 个角色、3 张延展海报、3 张应用图、4 档价格与 3 个色值均正确；正常滚动后 14 张图片全部加载成功（直接请求 6 张非首屏图也均返回 HTTP 200）；
   - 联系横幅 `.contact-banner__desc` 为 0、旧说明文案不存在；悬停官方号二维码仍正常出现；
-  - 无 4xx/5xx 响应、无 console error / warning。
+- 无 4xx/5xx 响应、无 console error / warning。
+
+## 8. 2026-12-26 补充：页脚「翎」字水印
+
+- 位置：`src/components/SiteFooter.tsx` 的 `.footer__watermark`，固定在页脚**最底部右下角空白内边距**中；`aria-hidden="true"`、`pointer-events: none`、禁止选中，纯装饰，不影响读屏与点击。
+- 样式：得意黑 `1.05rem`，`rgba(182, 220, 255, 0.34)`（手机 `0.86rem` / `0.32`），与深蓝页脚保持低对比，仅作若隐若现的署名水印。
+- 位置实测：
+  - 桌面 1440×1000：水印 1389–1403 × 976–993，位于页脚底边上方 7px；在版权行（底 963）与「回到顶部」（底 972）下方且更靠右，不重叠；
+  - 手机 390×844 @2x：水印 363–374 × 826–839，位于「回到顶部」底边（820）下方 6px，右侧 16px 留白，不溢出视口。
+- 两处截图均无 console error、页面无横向滚动；新预览见 `preview-footer.png` 与 `preview-mobile-footer.png`。
+- 修改方法已写入 [自主修改指南](EDITING-GUIDE.md) 第 1.1 节「页脚」行。

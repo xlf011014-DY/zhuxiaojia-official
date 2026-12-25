@@ -61,7 +61,7 @@ pnpm preview
    - 手机/触屏可点「二维码」按钮固定二维码，点空白处或按 Esc 收起；
    - 微信 `zh-I-yp` 一键复制；联系电话 `17359661633` 一键拨打；
    - 加盟沟通区块：联系主要负责人 `17359661633`。
-11. **页脚**：品牌名称、口号、导航（含「品牌IP」）；抖音官方号/猪小夹主理人均为可点击链接，并有各自二维码按钮与悬停效果；同步展示微信与联系电话。
+11. **页脚**：品牌名称、口号、导航（含「品牌IP」）；抖音官方号/猪小夹主理人均为可点击链接，并有各自二维码按钮与悬停效果；同步展示微信与联系电话。最底部右下角加入了一个低对比度的「翎」字水印（`aria-hidden` 纯装饰，不参与点击，不遮挡版权行与「回到顶部」按钮）。
 
 ## 当前已配置的真实信息
 
@@ -375,7 +375,7 @@ pnpm assets:hero
 
 更完整的记录、截图与说明见 [`docs/QA.md`](docs/QA.md)。
 
-本轮新增预览图：[角色舞台](docs/preview-ip-spotlight.png) · [角色图库](docs/preview-ip-poses.png) · [色值与态度](docs/preview-ip-values.png) · [玩法与套餐](docs/preview-ip-playbook.png) · [手机端角色舞台](docs/preview-ip-mobile.png) · [新首屏](docs/preview-desktop.png)
+本轮新增预览图：[角色舞台](docs/preview-ip-spotlight.png) · [角色图库](docs/preview-ip-poses.png) · [色值与态度](docs/preview-ip-values.png) · [玩法与套餐](docs/preview-ip-playbook.png) · [手机端角色舞台](docs/preview-ip-mobile.png) · [新首屏](docs/preview-desktop.png) · [页脚「翎」水印（桌面）](docs/preview-footer.png) · [页脚「翎」水印（手机）](docs/preview-mobile-footer.png)
 
 ## 目录结构
 

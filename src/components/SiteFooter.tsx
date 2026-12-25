@@ -94,6 +94,10 @@ export function SiteFooter() {
           </a>
         </div>
       </div>
+      {/* Quiet personal watermark — tucked into the footer's bottom-right padding. */}
+      <span className="footer__watermark" aria-hidden="true">
+        翎
+      </span>
     </footer>
   );
 }

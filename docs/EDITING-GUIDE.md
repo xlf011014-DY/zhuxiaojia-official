@@ -71,6 +71,7 @@
 | 微信 / 电话 | `contacts.wechat`、`contacts.phone` | 改这里会同步到联系卡片、门店信息、加盟电话和页脚（小红书文案里自动生成微信号/电话） |
 | 抖音账号 | `contacts.douyin[0]`、`[1]` | 改 `role`（账号名称）、`handle`、`id`（抖音号）、`href`（点击跳转链接）。**二维码图片要另外换，见第 3 节** |
 | 页脚 | `footer.blurb`、`footer.navTitle`、`footer.contactTitle` | 版权行里的品牌名与年份另有逻辑 |
+| 页脚最底部右侧的「翎」水印 | `src/components/SiteFooter.tsx` 的 `<span className="footer__watermark">翎</span>` 与 `SiteFooter.css` 的 `.footer__watermark` | 低对比度装饰字，默认 `aria-hidden`；想改字就改 span 里的字，想隐藏就删掉整个 span（或改 CSS 透明度/位置） |
 | 公司名 / 备案号 | `legal.companyName`、`icp`、`icpUrl`、`publicSecurityRecord` | 目前为空，页面不显示；有真实信息再填，不要编造 |
 
 **B. 躺平猪 IP 图鉴 → `src/config/ipManual.ts`**
