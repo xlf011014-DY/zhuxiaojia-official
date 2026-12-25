@@ -134,3 +134,15 @@
 - **素材清晰度**：首屏背景与角色来自你提供的位图（第三张 828×466 插画与 PDF 内嵌图片）；当前高清版本来自 Lanczos 放大 + 轻量锐化，若日后提供矢量/更高清源文件可进一步提升。
 - **主理人链接**：仍为抖音号 `73659109621` 搜索页（专属短链未提供）；二维码仍是所给第二张原卡。
 - **地图**：仍为真实地址生成的高德搜索链接；精确门店点位可替换 `store.info.mapUrl`。
+
+## 7. 线上部署实测
+
+- 提交：`c98b436 feat: layer hero illustration and launch Tuopingzhu IP manual section`
+- GitHub Actions 工作流 Run `51741749804`：`build` 成功，`deploy` 成功，GitHub Pages 已发布。
+- 线上地址：<https://xlf011014-dy.github.io/zhuxiaojia-official/>，实测 HTTP 200。
+- 线上浏览器复查（Chromium，1440×1000）：
+  - 9 个区块顺序正确、H1 为「猪小夹，夹住快乐！」、导航 7 项含「品牌IP」、meta description 已含「躺平猪」；
+  - 首屏背景为 `/zhuxiaojia-official/images/hero/hero-brand-banner-1800.webp` 且解码成功；7 个图层全部加载成功；文案顶 658、图层最低点 633，净空 25px；
+  - 躺平猪 IP 图鉴：6 个角色、3 张延展海报、3 张应用图、4 档价格与 3 个色值均正确；正常滚动后 14 张图片全部加载成功（直接请求 6 张非首屏图也均返回 HTTP 200）；
+  - 联系横幅 `.contact-banner__desc` 为 0、旧说明文案不存在；悬停官方号二维码仍正常出现；
+  - 无 4xx/5xx 响应、无 console error / warning。
