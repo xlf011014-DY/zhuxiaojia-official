@@ -3,6 +3,7 @@ import { assetUrl } from '../utils/asset';
 export type NavHref =
   | '#home'
   | '#about'
+  | '#ip-world'
   | '#experiences'
   | '#collection'
   | '#stores'
@@ -139,7 +140,6 @@ export interface SiteConfig {
     subtitle: string;
     primaryCta: string;
     secondaryCta: string;
-    highlights: string[];
     image: ImageAsset;
   };
   about: {
@@ -330,6 +330,7 @@ export const siteConfig: SiteConfig = {
   nav: [
     { label: '首页', href: '#home' },
     { label: '品牌介绍', href: '#about' },
+    { label: '品牌IP', href: '#ip-world' },
     { label: '潮玩精选', href: '#collection' },
     { label: '门店展示', href: '#stores' },
     { label: '活动资讯', href: '#news' },
@@ -340,7 +341,6 @@ export const siteConfig: SiteConfig = {
     subtitle: '泉州潮玩抓娃娃乐园，和朋友一起开启惊喜时光。',
     primaryCta: '探索猪小夹',
     secondaryCta: '寻找门店',
-    highlights: ['毛绒玩偶', '潮玩手办', '礼品兑换'],
     image: heroBannerImage,
   },
   about: {

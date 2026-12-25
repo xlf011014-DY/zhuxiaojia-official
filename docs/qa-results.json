@@ -1,31 +1,91 @@
 [
   {
-    "name": "Title, H1, description, canonical and eight sections intact",
+    "name": "Title, H1, canonical and nine sections (incl. new ip-world) intact",
     "pass": true,
-    "extra": "猪小夹，夹住快乐！"
+    "extra": "home,about,ip-world,experiences,film,collection,stores,news,contact"
   },
   {
-    "name": "No duplicate IDs, every img has alt, no dead links",
+    "name": "Meta description mentions 躺平猪; no duplicate IDs; all images have alt; no dead links",
     "pass": true,
     "extra": ""
   },
   {
-    "name": "Hero is a full-bleed background illustration, not a left/right split",
+    "name": "Primary navigation includes 品牌IP and fits beside the store CTA at 1440",
     "pass": true,
-    "extra": "{\"stage\":{\"w\":1440,\"h\":810},\"bg\":{\"w\":1440,\"h\":810,\"fit\":\"cover\",\"filter\":\"none\",\"opacity\":\"1\",\"cls\":\"hero__bg\",\"loading\":\"eager\",\"priority\":\"high\"},\"display\":\"block\"}"
+    "extra": "首页 / 品牌介绍 / 品牌IP / 潮玩精选 / 门店展示 / 活动资讯 / 联系我们"
   },
   {
-    "name": "Supplied third illustration is used crisp and unblurred",
+    "name": "Hero is a full-bleed layered illustration — no split layout, no white panel",
     "pass": true,
-    "extra": "{\"src\":\"hero-brand-banner-1800.webp\",\"natural\":[1440,810],\"filter\":\"none\"}"
+    "extra": "{\"stage\":[1440,788],\"artW\":1440,\"bg\":\"hero-brand-banner-1800.webp\",\"copyBg\":\"rgba(0, 0, 0, 0)\"}"
   },
   {
-    "name": "Copy panel is centered over the empty blue band and visible in first viewport",
+    "name": "Seven transparent layers (two pigs + clouds) are present, decoded and decorative",
     "pass": true,
-    "extra": "{\"w\":980,\"l\":230,\"r\":1210,\"t\":650,\"b\":970,\"bg\":\"rgba(255, 255, 255, 0.965)\",\"textAlign\":\"center\"}"
+    "extra": "cloud-top-left, cloud-top, cloud-left, cloud-mid, cloud-right, pig-main, pig-box"
   },
   {
-    "name": "Screenshot paragraph is removed from the contact banner",
+    "name": "Hero copy sits on open blue whitespace below all floating layers at 1440",
+    "pass": true,
+    "extra": "{\"copyTop\":658,\"maxLayerBottom\":633,\"copyBottom\":854,\"buttons\":[\"探索猪小夹\",\"寻找门店\"]}"
+  },
+  {
+    "name": "Moving the pointer nudges pig and cloud layers by small, different amounts",
+    "pass": true,
+    "extra": "{\"pig\":\"translate3d(-11.23px, -7.08px, 0px)\",\"cloud\":\"translate3d(-4.81px, -2.65px, 0px)\",\"box\":\"translate3d(-8.02px, -5.31px, 0px)\"}"
+  },
+  {
+    "name": "Layers ease back to rest when the pointer leaves the hero",
+    "pass": true,
+    "extra": "[\"translate3d(0px, 0px, 0px)\",\"translate3d(0px, 0px, 0px)\",\"translate3d(0px, 0px, 0px)\",\"translate3d(0px, 0px, 0px)\",\"translate3d(0px, 0px, 0px)\",\"translate3d(0px, 0px, 0px)\",\"translate3d(0px, 0px, 0px)\"]"
+  },
+  {
+    "name": "IP manual section heading and all curated sub-blocks are present",
+    "pass": true,
+    "extra": "[\"每一种心情，都有躺平猪\",\"从一句口号，到一整个快乐现场\",\"把快乐，穿进日常\",\"夹住快乐之前，先看这里\"]"
+  },
+  {
+    "name": "Character gallery shows the six PDF poses with captions",
+    "pass": true,
+    "extra": "先躺一会儿 / 把喜欢装满 / 沙发充电中 / 给自己比个心 / 惊喜开盒 / 躲进纸箱里"
+  },
+  {
+    "name": "Brand colour swatches show the three colours sampled from PDF p.5",
+    "pass": true,
+    "extra": "手册浅蓝 #5EB2E4 轻快 · 晴空 | 手册深蓝 #2F5EAA 沉稳 · 品牌 | 纸白 #FFFFFF 留白 · 呼吸"
+  },
+  {
+    "name": "Playbook: 3 game steps, 4 redemption rules and 4 member packages match PDF p.14",
+    "pass": true,
+    "extra": "A 100 枚 会员套餐 ¥79 / B 220 枚 会员套餐 ¥159 / C 330 枚 会员套餐 ¥229 / D 450 枚 会员套餐 ¥299"
+  },
+  {
+    "name": "Disclaimers clearly mark manual prices and mockups as reference only",
+    "pass": true,
+    "extra": "以上为品牌手册中的应用效果示意，非在售商品；实际周边以品牌正式发布为准。"
+  },
+  {
+    "name": "Nav highlights 品牌IP when the new section is in view",
+    "pass": true,
+    "extra": "location"
+  },
+  {
+    "name": "All IP manual images load lazily and all reveals fire",
+    "pass": true,
+    "extra": "{\"imgCount\":14,\"bad\":[]}"
+  },
+  {
+    "name": "No clipped text blocks or horizontal overflow inside the new section",
+    "pass": true,
+    "extra": "[]"
+  },
+  {
+    "name": "IP section CTA reaches the store; nav 品牌IP lands on the new section",
+    "pass": true,
+    "extra": "{\"ipCtaTop\":98,\"ipTop\":98,\"current\":\"location\"}"
+  },
+  {
+    "name": "Screenshot paragraph is still removed from the contact banner",
     "pass": true,
     "extra": "SAY HELLO 想来猪小夹玩？ 和我们一起发现更多快乐。 加盟沟通 想聊聊加盟合作？请联系主要负责人。 主要负责人电话 17359661633"
   },
@@ -37,7 +97,7 @@
   {
     "name": "Account labels and real destinations remain intact",
     "pass": true,
-    "extra": "[{\"text\":\"抖音官方号\",\"href\":\"https://v.douyin.com/JPjBc-35FsQ/\"},{\"text\":\"猪小夹主理人\",\"href\":\"https://www.douyin.com/search/73659109621?type=user\"}]"
+    "extra": ""
   },
   {
     "name": "WeChat, phone and franchise links intact",
@@ -60,27 +120,27 @@
     "extra": "{\"clip1\":\"91365475363\",\"clip2\":\"73659109621\",\"clip3\":\"zh-I-yp\"}"
   },
   {
-    "name": "Footer account labels remain clickable with hover QR",
+    "name": "Footer includes 品牌IP and account labels still reveal hover QR",
     "pass": true,
     "extra": ""
   },
   {
     "name": "Store shows full real address, hours, phone and enabled map",
     "pass": true,
-    "extra": "[\"福建 · 泉州\",\"福建省泉州市晋江市池店镇龙池路1号C区C5\",\"10:00–22:00\",\"17359661633\"]"
+    "extra": ""
   },
   {
     "name": "Christmas activity feature card remains intact",
     "pass": true,
-    "extra": "{\"title\":\"圣诞活动｜ 把节日快乐夹个满怀\",\"date\":\"12月20日—24日\",\"img\":\"christmas-activity-900.webp\",\"ok\":true,\"category\":\"节日企划\"}"
+    "extra": ""
   },
   {
     "name": "Brand film still loads poster, plays after click and hides overlay",
     "pass": true,
-    "extra": "{\"filmBefore\":{\"paused\":true,\"duration\":14.813673,\"overlay\":true,\"poster\":\"zhuxiaojia-store-tour-poster.jpg\"},\"filmAfter\":{\"paused\":false,\"time\":0.79,\"overlay\":false}}"
+    "extra": "{\"filmBefore\":{\"paused\":true,\"overlay\":true,\"poster\":\"zhuxiaojia-store-tour-poster.jpg\"},\"filmAfter\":{\"paused\":false,\"time\":0.73,\"overlay\":false}}"
   },
   {
-    "name": "New hero CTA buttons still scroll to About and Store sections",
+    "name": "Hero CTA buttons still scroll to About and Store sections",
     "pass": true,
     "extra": "{\"aboutTop\":98,\"storesTop\":98}"
   },
@@ -95,19 +155,24 @@
     "extra": "{\"consoleIssues\":[],\"failed\":[]}"
   },
   {
-    "name": "Mobile hero shows clear background, centered panel and fits first viewport",
+    "name": "Mobile hero: layered art, copy below layers, title on two lines, fits first viewport",
     "pass": true,
-    "extra": "{\"sw\":390,\"iw\":390,\"stageW\":390,\"panelL\":16,\"panelR\":374,\"panelB\":587,\"vh\":844,\"bg\":\"hero-brand-banner-1200.webp\",\"bgOk\":true,\"title\":\"猪小夹，夹住快乐！\"}"
+    "extra": "{\"sw\":390,\"iw\":390,\"stageW\":390,\"stageH\":350,\"copyTop\":292,\"copyBottom\":479,\"layerBottom\":277,\"vh\":844,\"bg\":\"hero-brand-banner-1200.webp\",\"bgOk\":true,\"layersOk\":true,\"title\":\"猪小夹，夹住快乐！\"}"
   },
   {
-    "name": "Mobile menu still opens and closes with Escape",
+    "name": "Mobile menu still opens with all seven links and closes on Escape",
     "pass": true,
-    "extra": ""
+    "extra": "首页 / 品牌介绍 / 品牌IP / 潮玩精选 / 门店展示 / 活动资讯 / 联系我们"
+  },
+  {
+    "name": "Mobile IP manual renders all pricing rows and poses without overflow",
+    "pass": true,
+    "extra": "{\"sw\":390,\"iw\":390,\"h2\":\"认识一下，躺平猪\",\"poses\":6,\"prices\":4,\"clipped\":[]}"
   },
   {
     "name": "Mobile contact also omits the removed paragraph",
     "pass": true,
-    "extra": "removed"
+    "extra": ""
   },
   {
     "name": "Mobile page has no console errors",
@@ -115,8 +180,13 @@
     "extra": ""
   },
   {
-    "name": "Reduced-motion mode shows new hero & content immediately",
+    "name": "Reduced-motion mode disables hero parallax, idle bob and pig float",
     "pass": true,
-    "extra": "{\"visible\":true,\"heroOpacity\":\"1\",\"words\":true,\"scroll\":\"auto\"}"
+    "extra": "{\"pig\":\"none\",\"layers\":[\"none\",\"none\",\"none\",\"none\",\"none\",\"none\",\"none\"],\"transforms\":[\"\",\"\",\"\",\"\",\"\",\"\",\"\"]}"
+  },
+  {
+    "name": "Seven-item navigation also fits at 1024 before switching to menu",
+    "pass": true,
+    "extra": "{\"navRight\":852,\"ctaLeft\":868,\"shellRight\":1004,\"sw\":1024,\"iw\":1024}"
   }
 ]

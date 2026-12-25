@@ -12,7 +12,9 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview --host 127.0.0.1",
     "typecheck": "tsc --noEmit",
-    "assets": "python scripts/process-assets.py"
+    "assets": "python scripts/process-assets.py",
+    "assets:hero": "python scripts/process-hero.py",
+    "assets:ip": "python scripts/process-ip-assets.py"
   },
   "dependencies": {
     "@phosphor-icons/react": "2.1.10",

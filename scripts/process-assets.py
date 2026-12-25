@@ -28,7 +28,6 @@ COLLECTION = IMAGES / "collection"
 NEWS = IMAGES / "news"
 CONTACT = IMAGES / "contact"
 BRAND = IMAGES / "brand"
-HERO = IMAGES / "hero"
 
 
 def save_webp(image: Image.Image, path: Path, quality: int = 82) -> None:
@@ -174,28 +173,13 @@ def make_contact_cards() -> None:
         print(f"contact/douyin-{slug}-card: {image.size[0]}x{image.size[1]}")
 
 
-def make_hero_banner() -> None:
-    """Upscale the supplied 828px brand illustration with Lanczos + light unsharp."""
-    source = Image.open(ORIGINALS / "hero-brand-banner-original.jpg").convert("RGB")
-    HERO.mkdir(parents=True, exist_ok=True)
-    for width in (1200, 1800, 2400):
-        height = round(source.height * width / source.width)
-        enlarged = source.resize((width, height), Image.Resampling.LANCZOS).filter(
-            ImageFilter.UnsharpMask(radius=1.25, percent=72, threshold=2)
-        )
-        save_webp(enlarged, HERO / f"hero-brand-banner-{width}.webp", 92)
-        if width == 2400:
-            save_jpeg(enlarged, HERO / "hero-brand-banner-2400.jpg", 92)
-        print(f"hero/hero-brand-banner-{width}: {width}x{height}")
-
-
 def main() -> None:
     STORE.mkdir(parents=True, exist_ok=True)
     COLLECTION.mkdir(parents=True, exist_ok=True)
 
     extract_logo()
 
-    # Hero: front entrance portrait. 1600 px is the largest web variant.
+    # Store gallery #1: front entrance portrait. 1600 px is the largest web variant.
     make_responsive("storefront-original.jpg", "storefront", [640, 900, 1200, 1600])
     make_responsive("store-wide-original.jpg", "store-wide", [640, 960, 1280])
     # Crop above the tabletop QR stand and below the ceiling; no QR is published.
@@ -231,7 +215,6 @@ def main() -> None:
         width=1200,
     )
     make_contact_cards()
-    make_hero_banner()
 
     # Christmas 2026 storefront activity photo, published at the client's request.
     make_responsive(

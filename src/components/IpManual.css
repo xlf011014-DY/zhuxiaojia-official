@@ -1,0 +1,1560 @@
+/* Brand IP manual section — a curated, public-facing edit of the supplied
+   《躺平猪手册全案》. The layout moves between bright-blue character theatre,
+   white gallery space and pastel poses, keeping the manual's blue/white
+   vocabulary while staying part of the existing site. */
+
+.ip-world {
+  position: relative;
+  overflow: clip;
+  padding: 116px 0 98px;
+  background: linear-gradient(180deg, #fff 0%, #fff 58%, #f6fbff 100%);
+}
+
+.ip-world__halftone {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: min(30vw, 360px);
+  height: 170px;
+  background-image: radial-gradient(var(--sky) 1.5px, transparent 1.7px);
+  background-size: 15px 15px;
+  opacity: 0.38;
+  pointer-events: none;
+  -webkit-mask-image: linear-gradient(145deg, #000 10%, transparent 78%);
+  mask-image: linear-gradient(145deg, #000 10%, transparent 78%);
+}
+
+.ip-world .section-heading {
+  max-width: 860px;
+}
+
+.ip-block {
+  margin-top: 86px;
+}
+
+.ip-subhead {
+  max-width: 840px;
+}
+
+.ip-subhead__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  color: var(--blue);
+  font-family: var(--font-latin);
+  font-size: 0.72rem;
+  font-weight: 800;
+  line-height: 1.4;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.ip-subhead__eyebrow svg {
+  flex: none;
+  color: var(--ink);
+  transform: rotate(-8deg);
+}
+
+.ip-subhead__title {
+  color: var(--blue-deep);
+  font-family: var(--font-display);
+  font-size: clamp(1.95rem, 3.2vw, 2.75rem);
+  font-weight: 400;
+  line-height: 1.18;
+  letter-spacing: 0.005em;
+  text-wrap: balance;
+}
+
+.ip-subhead__lead {
+  max-width: 700px;
+  margin-top: 12px;
+  color: var(--ink-soft);
+  font-size: 1rem;
+  line-height: 1.82;
+  text-wrap: pretty;
+}
+
+/* --------------------------------------------------------------------------
+   Spotlight — character theatre
+   -------------------------------------------------------------------------- */
+.ip-spotlight-wrap {
+  margin-top: 44px;
+}
+
+.ip-spotlight {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  align-items: stretch;
+  min-height: 510px;
+  overflow: hidden;
+  border-radius: 40px;
+  background: linear-gradient(135deg, #1f63de 0%, #1755d1 46%, #1246bb 100%);
+  box-shadow: 0 34px 70px -42px rgba(16, 58, 155, 0.62);
+  color: #fff;
+}
+
+.ip-spotlight::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.24) 1.4px, transparent 1.7px);
+  background-size: 15px 15px;
+  opacity: 0.55;
+  pointer-events: none;
+  -webkit-mask-image: linear-gradient(96deg, transparent 26%, #000 82%);
+  mask-image: linear-gradient(96deg, transparent 26%, #000 82%);
+}
+
+.ip-spotlight::after {
+  content: '';
+  position: absolute;
+  top: auto;
+  right: -120px;
+  bottom: -190px;
+  width: 480px;
+  height: 480px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.ip-spotlight__copy {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 54px 18px 54px 58px;
+}
+
+.ip-spotlight__label {
+  color: #dff2ff;
+  font-family: var(--font-latin);
+  font-size: 0.72rem;
+  font-weight: 800;
+  line-height: 1.4;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.ip-spotlight__title {
+  display: flex;
+  flex-direction: column;
+  margin-top: 15px;
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 5vw, 4.45rem);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: 0.005em;
+}
+
+.ip-spotlight__text {
+  max-width: 470px;
+  margin-top: 18px;
+  color: rgba(244, 250, 255, 0.9);
+  font-size: 1.03rem;
+  line-height: 1.86;
+  text-wrap: pretty;
+}
+
+.ip-spotlight__quote {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 18px;
+  color: var(--yellow);
+  font-size: 0.9325rem;
+  font-weight: 600;
+  line-height: 1.6;
+  letter-spacing: 0.02em;
+}
+
+.ip-spotlight__quote svg {
+  flex: none;
+}
+
+.ip-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 22px;
+}
+
+.ip-chips li {
+  padding: 7px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.34);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.ip-spotlight__art {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 500px;
+  padding: 20px 34px 12px 0;
+}
+
+.ip-spotlight__ring {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: min(78%, 392px);
+  aspect-ratio: 1;
+  border: 1.5px dashed rgba(255, 255, 255, 0.42);
+  border-radius: 50%;
+  transform: translate(-50%, -50%) rotate(-9deg);
+  pointer-events: none;
+}
+
+.ip-spotlight__ring::before {
+  content: '';
+  position: absolute;
+  inset: 18px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 50% 42%,
+    rgba(255, 255, 255, 0.28) 0%,
+    rgba(255, 255, 255, 0.08) 58%,
+    transparent 72%
+  );
+}
+
+.ip-spotlight__pig {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 378px);
+  height: auto;
+  filter: drop-shadow(0 30px 26px rgba(4, 24, 79, 0.38));
+  animation: ip-pig-bob 7.2s ease-in-out infinite alternate;
+  transform-origin: 50% 90%;
+  -webkit-user-drag: none;
+}
+
+@keyframes ip-pig-bob {
+  from {
+    transform: translate3d(0, -5px, 0) rotate(-1.1deg);
+  }
+  to {
+    transform: translate3d(0, 7px, 0) rotate(1.1deg);
+  }
+}
+
+.ip-spotlight__badge {
+  position: absolute;
+  top: 44px;
+  right: 34px;
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  width: 78px;
+  height: 78px;
+  border-radius: 50%;
+  background: var(--yellow);
+  box-shadow: 0 14px 24px -14px rgba(5, 25, 74, 0.55);
+  color: var(--navy);
+  font-family: var(--font-latin);
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  transform: rotate(9deg);
+}
+
+.ip-spotlight__star {
+  position: absolute;
+  top: 9%;
+  left: 8%;
+  z-index: 3;
+  color: var(--pink);
+  transform: rotate(-12deg);
+}
+
+/* --------------------------------------------------------------------------
+   Character poses
+   -------------------------------------------------------------------------- */
+.ip-poses {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 32px;
+}
+
+.ip-pose-wrap {
+  display: flex;
+  min-width: 0;
+}
+
+.ip-pose {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid rgba(16, 58, 155, 0.055);
+  border-radius: 30px;
+  transition:
+    transform 0.5s var(--ease),
+    box-shadow 0.5s var(--ease);
+}
+
+.ip-pose--ice {
+  background: #eaf5ff;
+}
+
+.ip-pose--pink {
+  background: #fff0f4;
+}
+
+.ip-pose--yellow {
+  background: #fff8dd;
+}
+
+.ip-pose:hover {
+  box-shadow: 0 26px 44px -30px rgba(16, 58, 155, 0.34);
+  transform: translateY(-6px);
+}
+
+.ip-pose__art {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 234px;
+  padding: 24px 26px 0;
+}
+
+.ip-pose__art img {
+  width: auto;
+  max-width: 88%;
+  height: auto;
+  max-height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 13px 12px rgba(16, 58, 155, 0.13));
+  transition: transform 0.55s var(--ease);
+  -webkit-user-drag: none;
+}
+
+.ip-pose:hover .ip-pose__art img {
+  transform: translateY(-5px) rotate(-1.2deg) scale(1.028);
+}
+
+.ip-pose__copy {
+  padding: 6px 26px 25px;
+}
+
+.ip-pose__tag {
+  display: inline-flex;
+  align-items: center;
+  height: 24px;
+  padding: 0 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.76);
+  color: var(--blue);
+  font-size: 0.715rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.045em;
+}
+
+.ip-pose__title {
+  margin-top: 9px;
+  color: var(--blue-deep);
+  font-family: var(--font-display);
+  font-size: 1.68rem;
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+.ip-pose__text {
+  margin-top: 5px;
+  color: var(--ink-soft);
+  font-size: 0.905rem;
+  line-height: 1.72;
+}
+
+/* --------------------------------------------------------------------------
+   Slogan strip
+   -------------------------------------------------------------------------- */
+.ip-slogan {
+  position: relative;
+  margin: 76px 0 0;
+}
+
+.ip-slogan img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1500 / 220;
+  object-fit: cover;
+  border-radius: 26px;
+  box-shadow: 0 22px 42px -32px rgba(16, 58, 155, 0.45);
+  -webkit-user-drag: none;
+}
+
+.ip-slogan figcaption {
+  margin-top: 10px;
+  color: var(--ink-soft);
+  font-size: 0.76rem;
+  font-weight: 600;
+  line-height: 1.6;
+  letter-spacing: 0.02em;
+}
+
+/* --------------------------------------------------------------------------
+   Brand extension — posters
+   -------------------------------------------------------------------------- */
+.ip-feature-wrap {
+  margin-top: 32px;
+}
+
+.ip-feature {
+  overflow: hidden;
+  border: 1px solid var(--line-soft);
+  border-radius: 32px;
+  background: #fff;
+  box-shadow: var(--shadow-card);
+}
+
+.ip-feature__media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1590 / 694;
+  object-fit: cover;
+  -webkit-user-drag: none;
+}
+
+.ip-feature__copy {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 34px;
+  padding: 25px 34px 28px;
+}
+
+.ip-feature__heading {
+  flex: none;
+  min-width: 270px;
+}
+
+.ip-poster-tag {
+  display: inline-flex;
+  align-items: center;
+  height: 24px;
+  padding: 0 10px;
+  border-radius: 999px;
+  background: var(--ice);
+  color: var(--blue);
+  font-size: 0.715rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.045em;
+}
+
+.ip-feature__title {
+  margin-top: 9px;
+  color: var(--blue-deep);
+  font-family: var(--font-display);
+  font-size: clamp(1.65rem, 2.4vw, 2.12rem);
+  font-weight: 400;
+  line-height: 1.22;
+}
+
+.ip-feature__text {
+  max-width: 540px;
+  color: var(--ink-soft);
+  font-size: 0.965rem;
+  line-height: 1.82;
+  text-wrap: pretty;
+}
+
+.ip-extension-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.ip-poster-wrap {
+  display: flex;
+  min-width: 0;
+}
+
+.ip-poster {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--line-soft);
+  border-radius: 30px;
+  background: #fff;
+  box-shadow: 0 20px 42px -36px rgba(16, 58, 155, 0.38);
+  transition:
+    transform 0.5s var(--ease),
+    box-shadow 0.5s var(--ease);
+}
+
+.ip-poster:hover {
+  box-shadow: 0 28px 48px -32px rgba(16, 58, 155, 0.42);
+  transform: translateY(-5px);
+}
+
+.ip-poster__media {
+  overflow: hidden;
+  background: #eaf5ff;
+}
+
+.ip-poster__media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+  transition: transform 0.7s var(--ease);
+  -webkit-user-drag: none;
+}
+
+.ip-poster:hover .ip-poster__media img {
+  transform: scale(1.018);
+}
+
+.ip-poster__copy {
+  padding: 21px 26px 25px;
+}
+
+.ip-poster__title {
+  margin-top: 9px;
+  color: var(--blue-deep);
+  font-family: var(--font-display);
+  font-size: 1.66rem;
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+.ip-poster__text {
+  margin-top: 6px;
+  color: var(--ink-soft);
+  font-size: 0.925rem;
+  line-height: 1.78;
+  text-wrap: pretty;
+}
+
+/* --------------------------------------------------------------------------
+   Brand colour + attitude
+   -------------------------------------------------------------------------- */
+.ip-values {
+  display: grid;
+  grid-template-columns: minmax(0, 1.06fr) minmax(0, 0.94fr);
+  gap: 24px;
+  align-items: stretch;
+}
+
+.ip-values__col {
+  display: flex;
+  min-width: 0;
+}
+
+.ip-colors {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 35px 36px 30px;
+  border: 1px solid rgba(16, 58, 155, 0.06);
+  border-radius: 32px;
+  background: var(--ice);
+}
+
+.ip-colors__eyebrow {
+  color: var(--blue);
+  font-family: var(--font-latin);
+  font-size: 0.72rem;
+  font-weight: 800;
+  line-height: 1.4;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.ip-colors__title {
+  margin-top: 11px;
+  color: var(--blue-deep);
+  font-family: var(--font-display);
+  font-size: clamp(1.85rem, 2.7vw, 2.42rem);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.ip-colors__text {
+  max-width: 490px;
+  margin-top: 11px;
+  color: var(--ink-soft);
+  font-size: 0.955rem;
+  line-height: 1.82;
+  text-wrap: pretty;
+}
+
+.ip-swatches {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.ip-swatch {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.ip-swatch__chip {
+  display: block;
+  height: 92px;
+  border-radius: 18px;
+  box-shadow: inset 0 0 0 1px rgba(9, 34, 83, 0.07);
+}
+
+.ip-swatch__chip.is-light {
+  border: 1px solid var(--line);
+  background-image: linear-gradient(135deg, #fff 0%, #f5fbff 100%);
+  box-shadow: 0 9px 18px -14px rgba(16, 58, 155, 0.28);
+}
+
+.ip-swatch__name {
+  margin-top: 10px;
+  color: var(--ink);
+  font-size: 0.855rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.ip-swatch__hex {
+  color: var(--blue);
+  font-family: var(--font-latin);
+  font-size: 0.76rem;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.045em;
+}
+
+.ip-swatch__mood {
+  color: var(--ink-soft);
+  font-size: 0.72rem;
+  line-height: 1.6;
+}
+
+.ip-colors__note {
+  margin-top: auto;
+  padding-top: 18px;
+  color: var(--ink-soft);
+  font-size: 0.74rem;
+  line-height: 1.6;
+}
+
+.ip-attitude {
+  position: relative;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  overflow: hidden;
+  padding: 35px 36px 31px;
+  border-radius: 32px;
+  background: linear-gradient(152deg, #1c58d0 0%, #103a9b 52%, #0b2a6b 100%);
+  color: #fff;
+}
+
+.ip-attitude::before {
+  content: '';
+  position: absolute;
+  right: -42px;
+  bottom: -54px;
+  width: 290px;
+  height: 290px;
+  border-radius: 50%;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.26) 1.5px, transparent 1.8px);
+  background-size: 13px 13px;
+  opacity: 0.72;
+  transform: rotate(10deg);
+  pointer-events: none;
+}
+
+.ip-attitude__star {
+  position: absolute;
+  top: 30px;
+  right: 32px;
+  color: var(--yellow);
+  transform: rotate(11deg);
+}
+
+.ip-attitude__eyebrow {
+  position: relative;
+  z-index: 1;
+  color: rgba(234, 245, 255, 0.78);
+  font-family: var(--font-latin);
+  font-size: 0.72rem;
+  font-weight: 800;
+  line-height: 1.4;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.ip-attitude__title {
+  position: relative;
+  z-index: 1;
+  margin-top: 11px;
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.05vw, 2.8rem);
+  font-weight: 400;
+  line-height: 1.18;
+}
+
+.ip-attitude__slogans {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 22px;
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: clamp(1.42rem, 2.15vw, 1.86rem);
+  font-weight: 400;
+  line-height: 1.36;
+}
+
+.ip-attitude__aside {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.ip-attitude__aside strong {
+  color: var(--yellow);
+  font-family: var(--font-latin);
+  font-size: 0.86rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+.ip-attitude__aside span {
+  color: rgba(255, 255, 255, 0.86);
+  font-size: 0.89rem;
+  line-height: 1.6;
+}
+
+/* --------------------------------------------------------------------------
+   Brand applications
+   -------------------------------------------------------------------------- */
+.ip-apps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 32px;
+}
+
+.ip-app-wrap {
+  display: flex;
+  min-width: 0;
+}
+
+.ip-app {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.ip-app__media {
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  border: 1px solid var(--line-soft);
+  border-radius: 24px;
+  background: #f2f7fc;
+}
+
+.ip-app__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s var(--ease);
+  -webkit-user-drag: none;
+}
+
+.ip-app:hover .ip-app__media img {
+  transform: scale(1.025);
+}
+
+.ip-app__name {
+  margin-top: 15px;
+  color: var(--blue-deep);
+  font-family: var(--font-display);
+  font-size: 1.46rem;
+  font-weight: 400;
+  line-height: 1.3;
+}
+
+.ip-app__text {
+  margin-top: 4px;
+  color: var(--ink-soft);
+  font-size: 0.912rem;
+  line-height: 1.74;
+}
+
+.ip-apps__note {
+  margin-top: 19px;
+  color: var(--ink-soft);
+  font-size: 0.77rem;
+  line-height: 1.7;
+}
+
+/* --------------------------------------------------------------------------
+   Playbook — rules + price menu
+   -------------------------------------------------------------------------- */
+.ip-playbook {
+  display: grid;
+  grid-template-columns: minmax(0, 1.13fr) minmax(0, 0.87fr);
+  gap: 24px;
+  align-items: stretch;
+  margin-top: 32px;
+}
+
+.ip-playbook__col {
+  display: flex;
+  min-width: 0;
+}
+
+.ip-playbook__card {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 27px;
+  padding: 32px 34px;
+  border: 1px solid var(--line);
+  border-radius: 32px;
+  background: #fff;
+  box-shadow: var(--shadow-card);
+}
+
+.ip-rule-title {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--blue-deep);
+  font-size: 1.04rem;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.ip-rule-title svg {
+  flex: none;
+  color: var(--blue);
+}
+
+.ip-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  margin-top: 16px;
+}
+
+.ip-steps li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: var(--ink);
+  font-size: 0.955rem;
+  line-height: 1.7;
+}
+
+.ip-step-no {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  margin-top: 2px;
+  border-radius: 50%;
+  background: var(--blue);
+  color: #fff;
+  font-family: var(--font-latin);
+  font-size: 0.77rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.ip-rule-group--rules {
+  padding-top: 25px;
+  border-top: 1px dashed rgba(16, 58, 155, 0.18);
+}
+
+.ip-rules {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px 20px;
+  margin-top: 14px;
+}
+
+.ip-rules li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  color: var(--ink-soft);
+  font-size: 0.885rem;
+  line-height: 1.68;
+}
+
+.ip-rule-dot {
+  flex: none;
+  width: 5px;
+  height: 5px;
+  margin-top: 8px;
+  border-radius: 50%;
+  background: var(--blue);
+}
+
+.ip-prices {
+  position: relative;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  overflow: hidden;
+  padding: 30px 30px 25px;
+  border-radius: 32px;
+  background: linear-gradient(160deg, #1c5bd6 0%, #1750c6 42%, #103a9b 100%);
+  color: #fff;
+}
+
+.ip-prices::before {
+  content: '';
+  position: absolute;
+  top: -70px;
+  right: -64px;
+  width: 230px;
+  height: 230px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.ip-prices__head {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.ip-prices__eyebrow {
+  color: rgba(234, 245, 255, 0.72);
+  font-family: var(--font-latin);
+  font-size: 0.68rem;
+  font-weight: 800;
+  line-height: 1.4;
+  letter-spacing: 0.16em;
+}
+
+.ip-prices__title {
+  margin-top: 4px;
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.ip-prices__icon {
+  flex: none;
+  color: var(--yellow);
+}
+
+.ip-price-list {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.ip-price {
+  display: grid;
+  grid-template-columns: 30px minmax(0, 1fr) auto auto;
+  align-items: center;
+  column-gap: 9px;
+  padding: 9px 13px 9px 10px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.ip-price__tier {
+  display: grid;
+  place-items: center;
+  width: 27px;
+  height: 27px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.17);
+  color: var(--yellow);
+  font-family: var(--font-latin);
+  font-size: 0.79rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.ip-price__coins {
+  color: #fff;
+  font-size: 0.925rem;
+  font-weight: 700;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.ip-price__label {
+  color: rgba(234, 245, 255, 0.7);
+  font-size: 0.69rem;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.ip-price__price {
+  margin-left: 3px;
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 400;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.ip-price__price small {
+  margin-right: 2px;
+  color: var(--yellow);
+  font-family: var(--font-latin);
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+.ip-prices__note {
+  position: relative;
+  z-index: 1;
+  margin-top: auto;
+  padding-top: 16px;
+  color: rgba(234, 245, 255, 0.74);
+  font-size: 0.73rem;
+  line-height: 1.65;
+}
+
+.ip-playbook__note {
+  margin-top: 16px;
+  color: var(--ink-soft);
+  font-size: 0.77rem;
+  line-height: 1.7;
+}
+
+/* --------------------------------------------------------------------------
+   Closing CTA + provenance
+   -------------------------------------------------------------------------- */
+.ip-world__cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-top: 68px;
+  padding: 28px 34px;
+  border: 1px solid var(--line-soft);
+  border-radius: 30px;
+  background: var(--ice);
+}
+
+.ip-world__cta-title {
+  color: var(--blue-deep);
+  font-family: var(--font-display);
+  font-size: 1.85rem;
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+.ip-world__cta-text {
+  margin-top: 4px;
+  color: var(--ink-soft);
+  font-size: 0.93rem;
+  line-height: 1.7;
+}
+
+.ip-world__cta .btn {
+  flex: none;
+}
+
+.ip-world__source {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 8px;
+  max-width: 900px;
+  margin: 24px auto 0;
+  color: #7385a3;
+  font-size: 0.74rem;
+  line-height: 1.72;
+  text-align: center;
+}
+
+.ip-world__source svg {
+  flex: none;
+  margin-top: 3px;
+  color: var(--ink-soft);
+  transform: rotate(-8deg);
+}
+
+/* --------------------------------------------------------------------------
+   Responsive
+   -------------------------------------------------------------------------- */
+@media (max-width: 1023px) {
+  .ip-world {
+    padding-top: 100px;
+  }
+
+  .ip-spotlight {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    min-height: 460px;
+  }
+
+  .ip-spotlight__copy {
+    padding: 42px 12px 42px 40px;
+  }
+
+  .ip-spotlight__art {
+    min-height: 450px;
+    padding-right: 20px;
+  }
+
+  .ip-spotlight__pig {
+    width: min(100%, 330px);
+  }
+
+  .ip-spotlight__badge {
+    top: 30px;
+    right: 22px;
+    width: 66px;
+    height: 66px;
+    font-size: 0.74rem;
+  }
+
+  .ip-pose__art {
+    height: 212px;
+  }
+}
+
+@media (max-width: 899px) {
+  .ip-spotlight {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+  }
+
+  .ip-spotlight__copy {
+    padding: 38px 32px 8px;
+  }
+
+  .ip-spotlight__title {
+    font-size: clamp(2.75rem, 8vw, 3.5rem);
+  }
+
+  .ip-spotlight__text {
+    max-width: 520px;
+  }
+
+  .ip-spotlight__art {
+    min-height: 330px;
+    padding: 4px 28px 26px;
+  }
+
+  .ip-spotlight__pig {
+    width: min(76%, 300px);
+  }
+
+  .ip-spotlight__ring {
+    width: min(70%, 290px);
+  }
+
+  .ip-spotlight__badge {
+    top: 12px;
+    right: 26px;
+    width: 62px;
+    height: 62px;
+  }
+
+  .ip-spotlight__star {
+    top: 14%;
+    left: 12%;
+  }
+
+  .ip-poses {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ip-values {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .ip-apps {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 26px;
+    max-width: 500px;
+  }
+
+  .ip-playbook {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .ip-feature__copy {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+    padding: 21px 24px 24px;
+  }
+
+  .ip-feature__heading {
+    min-width: 0;
+  }
+
+  .ip-rule-group--rules {
+    padding-top: 23px;
+  }
+}
+
+@media (max-width: 640px) {
+  .ip-world {
+    padding: 82px 0 70px;
+  }
+
+  .ip-block {
+    margin-top: 64px;
+  }
+
+  .ip-subhead__lead {
+    font-size: 0.95rem;
+    line-height: 1.78;
+  }
+
+  .ip-spotlight-wrap {
+    margin-top: 30px;
+  }
+
+  .ip-spotlight {
+    border-radius: 30px;
+  }
+
+  .ip-spotlight__copy {
+    padding: 30px 22px 4px;
+  }
+
+  .ip-spotlight__label {
+    font-size: 0.66rem;
+    letter-spacing: 0.12em;
+  }
+
+  .ip-spotlight__title {
+    margin-top: 11px;
+    font-size: clamp(2.5rem, 11vw, 3.15rem);
+  }
+
+  .ip-spotlight__text {
+    margin-top: 13px;
+    font-size: 0.96rem;
+    line-height: 1.78;
+  }
+
+  .ip-spotlight__quote {
+    margin-top: 13px;
+    font-size: 0.86rem;
+  }
+
+  .ip-chips {
+    margin-top: 16px;
+    gap: 7px;
+  }
+
+  .ip-chips li {
+    padding: 6px 11px;
+    font-size: 0.75rem;
+  }
+
+  .ip-spotlight__art {
+    min-height: 276px;
+    padding: 2px 18px 18px;
+  }
+
+  .ip-spotlight__pig {
+    width: min(72%, 245px);
+  }
+
+  .ip-spotlight__ring {
+    width: min(64%, 238px);
+  }
+
+  .ip-spotlight__badge {
+    top: 2px;
+    right: 18px;
+    width: 54px;
+    height: 54px;
+    font-size: 0.66rem;
+  }
+
+  .ip-spotlight__star {
+    top: 10%;
+    left: 12%;
+    width: 26px;
+    height: 26px;
+  }
+
+  .ip-poses {
+    gap: 12px;
+    margin-top: 24px;
+  }
+
+  .ip-pose {
+    border-radius: 24px;
+  }
+
+  .ip-pose__art {
+    height: 168px;
+    padding: 18px 12px 0;
+  }
+
+  .ip-pose__copy {
+    padding: 4px 15px 17px;
+  }
+
+  .ip-pose__tag {
+    height: 22px;
+    padding: 0 8px;
+    font-size: 0.655rem;
+  }
+
+  .ip-pose__title {
+    margin-top: 7px;
+    font-size: 1.32rem;
+  }
+
+  .ip-pose__text {
+    margin-top: 4px;
+    font-size: 0.795rem;
+    line-height: 1.65;
+  }
+
+  .ip-slogan {
+    margin-top: 52px;
+  }
+
+  .ip-slogan img {
+    border-radius: 18px;
+  }
+
+  .ip-slogan figcaption {
+    margin-top: 8px;
+    font-size: 0.69rem;
+  }
+
+  .ip-feature-wrap {
+    margin-top: 24px;
+  }
+
+  .ip-feature {
+    border-radius: 26px;
+  }
+
+  .ip-feature__copy {
+    padding: 18px 19px 21px;
+    gap: 8px;
+  }
+
+  .ip-feature__title {
+    font-size: 1.55rem;
+  }
+
+  .ip-feature__text {
+    font-size: 0.905rem;
+    line-height: 1.76;
+  }
+
+  .ip-extension-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+    margin-top: 18px;
+  }
+
+  .ip-poster {
+    border-radius: 24px;
+  }
+
+  .ip-poster__copy {
+    padding: 17px 19px 21px;
+  }
+
+  .ip-poster__title {
+    font-size: 1.48rem;
+  }
+
+  .ip-poster__text {
+    font-size: 0.895rem;
+  }
+
+  .ip-colors,
+  .ip-attitude {
+    padding: 28px 22px 25px;
+    border-radius: 26px;
+  }
+
+  .ip-colors__title,
+  .ip-attitude__title {
+    font-size: 1.88rem;
+  }
+
+  .ip-swatch__chip {
+    height: 74px;
+    border-radius: 14px;
+  }
+
+  .ip-attitude__star {
+    top: 24px;
+    right: 22px;
+    width: 36px;
+    height: 36px;
+  }
+
+  .ip-attitude__slogans {
+    margin-top: 18px;
+    font-size: 1.42rem;
+  }
+
+  .ip-attitude__aside {
+    margin-top: 22px;
+  }
+
+  .ip-apps {
+    margin-top: 24px;
+    gap: 24px;
+  }
+
+  .ip-app__media {
+    border-radius: 20px;
+  }
+
+  .ip-app__name {
+    font-size: 1.34rem;
+  }
+
+  .ip-playbook {
+    margin-top: 24px;
+    gap: 16px;
+  }
+
+  .ip-playbook__card {
+    gap: 22px;
+    padding: 25px 21px 23px;
+    border-radius: 26px;
+  }
+
+  .ip-rules {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+
+  .ip-prices {
+    padding: 25px 20px 21px;
+    border-radius: 26px;
+  }
+
+  .ip-price {
+    column-gap: 7px;
+    padding: 9px 11px 9px 9px;
+  }
+
+  .ip-price__coins {
+    font-size: 0.88rem;
+  }
+
+  .ip-price__label {
+    font-size: 0.655rem;
+  }
+
+  .ip-price__price {
+    font-size: 1.45rem;
+  }
+
+  .ip-world__cta {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+    margin-top: 52px;
+    padding: 24px 22px;
+    border-radius: 26px;
+  }
+
+  .ip-world__cta-title {
+    font-size: 1.65rem;
+  }
+
+  .ip-world__cta-text {
+    font-size: 0.89rem;
+  }
+
+  .ip-world__source {
+    margin-top: 20px;
+    font-size: 0.7rem;
+    text-align: left;
+  }
+}
+
+@media (max-width: 360px) {
+  .ip-pose__art {
+    height: 148px;
+    padding-top: 15px;
+  }
+
+  .ip-pose__copy {
+    padding-inline: 12px;
+  }
+
+  .ip-pose__title {
+    font-size: 1.2rem;
+  }
+
+  .ip-pose__text {
+    font-size: 0.76rem;
+  }
+
+  .ip-swatch__chip {
+    height: 62px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ip-spotlight__pig {
+    animation: none;
+  }
+
+  .ip-pose:hover,
+  .ip-poster:hover,
+  .ip-pose:hover .ip-pose__art img,
+  .ip-poster:hover .ip-poster__media img,
+  .ip-app:hover .ip-app__media img {
+    transform: none;
+  }
+}

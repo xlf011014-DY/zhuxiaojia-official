@@ -1,6 +1,7 @@
 import { SiteHeader } from './components/SiteHeader';
 import { Hero } from './components/Hero';
 import { About } from './components/About';
+import { IpManual } from './components/IpManual';
 import { Experience } from './components/Experience';
 import { BrandFilm } from './components/BrandFilm';
 import { Collection } from './components/Collection';
@@ -20,6 +21,7 @@ export default function App() {
       <main id="main-content" tabIndex={-1}>
         <Hero />
         <About />
+        <IpManual />
         <Experience />
         <BrandFilm />
         <Collection />
