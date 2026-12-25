@@ -36,6 +36,8 @@ pnpm preview
 
 也可以使用 npm：`npm install` 后执行 `npm run dev` / `npm run build` / `npm run preview`。
 
+> **想自己改网站文字、换图片？** 请看专门的 [自主修改指南（docs/EDITING-GUIDE.md）](docs/EDITING-GUIDE.md)：包含 GitHub 网页直接改字、文字位置速查表、本机预览、各类图片替换对照表、首屏/IP 手册特殊说明与回滚方法。
+
 ## 首页内容
 
 1. **吸顶导航**：真实品牌圆形标识 + 吸顶半透明导航（共 7 项：首页 / 品牌介绍 / 品牌IP / 潮玩精选 / 门店展示 / 活动资讯 / 联系我们）；移动端全屏菜单、当前栏目高亮、「寻找门店」按钮。
